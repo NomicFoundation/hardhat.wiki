@@ -48,7 +48,7 @@ develop: {
 
 The `solc` config field is an optional object which can contain the following keys:
 
-* `version`: The solc version to use. We recommend always setting this field. Default value: `“0.5.3”`.
+* `version`: The solc version to use. We recommend always setting this field. Default value: `"0.5.3"`.
 * `optimizer`: An object with `enabled` and `runs` keys. Default value: `{ enabled: false, runs: 200 }`.
 * `evmVersion`: A string controlling the target evm version. One of `"homestead"`, `"tangerineWhistle"`, `"spuriousDragon"`, `"byzantium"`, and `"constantinople"`. Default value: `"byzantium"`.
 
@@ -67,5 +67,3 @@ You can customize the different paths that buidler uses by providing an object w
 ## Quickly integrating other tools
 
 Buidler's config file will always run before any task, so you can use it to integrate with other tools, like importing `@babel/register`.
-
-
