@@ -48,14 +48,14 @@ develop: {
 
 The `solc` config field is an optional object which can contain the following keys:
 
-* `version`: The solc version to use. We recommend always setting this field. Default value: `"0.5.3"`.
+* `version`: The solc version to use. We recommend always setting this field. Default value: `"0.5.5"`.
 * `optimizer`: An object with `enabled` and `runs` keys. Default value: `{ enabled: false, runs: 200 }`.
 * `evmVersion`: A string controlling the target evm version. One of `"homestead"`, `"tangerineWhistle"`, `"spuriousDragon"`, `"byzantium"`, and `"constantinople"`. Default value: `"byzantium"`.
 
 
 #### Path configuration
 
-You can customize the different paths that buidler uses by providing an object with the following keys:
+You can customize the different paths that Buidler uses by providing an object with the following keys:
 
 * `root`: The root of the Buidler project. This path is resolved from the `buidler.config.js`'s directory. Default value: '.'.
 * `sources`: The directory where your contract are stored. This path is resolved from the project's root. Default value: './contracts'.
