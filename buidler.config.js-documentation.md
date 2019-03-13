@@ -50,7 +50,7 @@ The `solc` config field is an optional object which can contain the following ke
 
 * `version`: The solc version to use. We recommend always setting this field. Default value: `"0.5.5"`.
 * `optimizer`: An object with `enabled` and `runs` keys. Default value: `{ enabled: false, runs: 200 }`.
-* `evmVersion`: A string controlling the target evm version. One of `"homestead"`, `"tangerineWhistle"`, `"spuriousDragon"`, `"byzantium"`, and `"constantinople"`. Default value: `"byzantium"`.
+* `evmVersion`: A string controlling the target evm version. One of `"homestead"`, `"tangerineWhistle"`, `"spuriousDragon"`, `"byzantium"`, `"constantinople"`, and `"petersburg"`. Default value: `"petersburg"`.
 
 
 #### Path configuration
